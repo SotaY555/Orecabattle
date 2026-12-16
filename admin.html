@@ -110,7 +110,7 @@
   </header>
 
   <div class="admin-container">
-    
+
     <!-- モンスター選択エリア -->
     <div class="glass-card" style="margin-bottom: 1.5rem;">
       <div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
@@ -121,10 +121,10 @@
 
     <!-- 編集メインフォーム -->
     <div class="glass-card" style="margin-bottom: 1.5rem;">
-      
+
       <!-- 1. 基本情報・ステータスフォーム -->
       <h3 style="color: #fbbf24; border-bottom: 1px solid #334155; padding-bottom: 0.5rem; margin-bottom: 1rem;">基本情報・ステータス</h3>
-      
+
       <div class="form-grid-3">
         <div class="form-group">
           <label>ID (変更不可)</label>
@@ -330,7 +330,7 @@
     function updateReelEditFields(maxCaps = []) {
       const rarity = parseInt(document.getElementById('m_rarity').value) || 1;
       const container = document.getElementById('reelsEditContainer');
-      
+
       const checkedSkillIds = [];
       document.querySelectorAll('.skill-chk:checked').forEach(chk => {
         const v = chk.value;
@@ -412,7 +412,7 @@
 
     function updateReelCapacitySum() {
       const rarity = parseInt(document.getElementById('m_rarity').value) || 1;
-      
+
       for (let r = 0; r < rarity; r++) {
         let usedCap = 0;
         const selects = document.querySelectorAll(`.reel-slot-select[data-reel="${r}"]`);
@@ -487,11 +487,11 @@
       });
 
       let code = `// オレカバトル2 モンスターデータベース（章別オブジェクト階層構造）\nconst MONSTERS = {\n`;
-      
+
       const chapters = Object.keys(grouped);
       chapters.forEach((ch, chIdx) => {
         code += `  ${JSON.stringify(ch)}: [\n`;
-        
+
         grouped[ch].forEach((m, mIdx) => {
           code += `    {\n`;
           code += `      id: ${JSON.stringify(m.id)},\n`;
@@ -502,7 +502,7 @@
           code += `      stats: ${JSON.stringify(m.stats)},\n`;
           code += `      exSkill: ${JSON.stringify(m.exSkill || '')},\n`;
           code += `      maxCapacity: ${JSON.stringify(m.maxCapacity)},\n`;
-          
+
           code += `      initialReels: [\n`;
           if (m.initialReels) {
             m.initialReels.forEach((reel, rIdx) => {
