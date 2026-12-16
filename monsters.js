@@ -7,8 +7,8 @@ const MONSTERS = {
       rarity: 1,
       attribute: "土",
       race: "幻獣",
-      stats: {"hp":"42-44","attack":"25-26","speed":"12-13"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"110-116","attack":"33-35","speed":"12-13"},
+      exSkill: {"normal":{"name":"宝石つぶて","effect":"敵ランダムに土属性多段攻撃（倍率150%×2〜4回）"},"super":{"name":"宝石みだれうち","effect":"敵ランダムに土属性多段攻撃（倍率170%×3〜5回）"}},
       maxCapacity: [14],
       initialReels: [
         [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 18 /* EXゲージ+1 (コスト:1) */, 48 /* EXゲージ+2 (コスト:2) */, 88 /* 宝石弾 (コスト:2.6) */]
@@ -21,8 +21,8 @@ const MONSTERS = {
       rarity: 1,
       attribute: "風",
       race: "水族",
-      stats: {"hp":"33-35","attack":"21-22","speed":"8"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"33-35","attack":"21-22","speed":"46-49"},
+      exSkill: {"normal":{"name":"自爆!!","effect":"倍率300%の無属性全体物理攻撃。自身は即死"},"super":{"name":"自爆!!!","effect":"倍率400%の無属性全体物理攻撃。自身は即死"}},
       maxCapacity: [14.6],
       initialReels: [
         [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 90 /* 自爆 (コスト:2.6) */, 514 /* とっこう (コスト:6) */]
@@ -35,8 +35,8 @@ const MONSTERS = {
       rarity: 1,
       attribute: "水",
       race: "獣",
-      stats: {"hp":"42-44","attack":"21-22","speed":"38-40"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"42-44","attack":"35-37","speed":"38-40"},
+      exSkill: {"normal":{"name":"プリンセスの命令","effect":"1ターン味方全員のコマンドレベル+1（行動後1下がる）"},"super":{"name":"王女の命令","effect":"味方全員のコマンドレベル+1"}},
       maxCapacity: [9],
       initialReels: [
         [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 16 /* プリンセスのおうえん (コスト:1) */]
@@ -49,8 +49,8 @@ const MONSTERS = {
       rarity: 2,
       attribute: "水",
       race: "獣",
-      stats: {"hp":"84-89","attack":"35-37","speed":"50-53"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"127-134","attack":"42-44","speed":"55-58"},
+      exSkill: {"normal":{"name":"王女の命令","effect":"味方全員のコマンドレベル+1"},"super":{"name":"女王の命令","effect":"味方全員のコマンドレベル+2"}},
       maxCapacity: [12,12],
       initialReels: [
         [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 16 /* プリンセスのおうえん (コスト:1) */],
@@ -64,8 +64,8 @@ const MONSTERS = {
       rarity: 3,
       attribute: "水",
       race: "獣",
-      stats: {"hp":"152-161","attack":"42-44","speed":"59-62"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"212-224","attack":"46-49","speed":"63-67"},
+      exSkill: {"normal":{"name":"女王の命令","effect":"味方全員のコマンドレベル+2"},"super":{"name":"女王の絶対命令","effect":"味方全員のコマンドレベルを最大まで上げる"}},
       maxCapacity: [12,14,21],
       initialReels: [
         [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 16 /* プリンセスのおうえん (コスト:1) */],
@@ -80,13 +80,13 @@ const MONSTERS = {
       rarity: 1,
       attribute: "火",
       race: "獣",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"55-58","attack":"33-35","speed":"55-58"},
+      exSkill: {"normal":{"name":"火玉おとし","effect":"火属性多段攻撃（倍率150%で2〜3発）。ヒットした相手の素早さ低下"},"super":{"name":"火球弾","effect":"火属性多段攻撃（倍率200%で4発）。ヒットした相手の素早さ低下"}},
       maxCapacity: [12],
       initialReels: [
-        []
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 98 /* あまがみ (コスト:2.8) */, 63 /* じゃれつき (コスト:2.4) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,41,63,98]
     },
     {
       id: "OBS00-007",
@@ -94,15 +94,15 @@ const MONSTERS = {
       rarity: 3,
       attribute: "水",
       race: "獣",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"186-197","attack":"49-52","speed":"66-70"},
+      exSkill: {"normal":{"name":"氷雪風牙","effect":"敵1体に氷属性多段物理攻撃（倍率90%で3〜5回）。風邪付与あり"},"super":{"name":"氷晶霜牙","effect":"敵1体に氷属性多段物理攻撃（倍率110%で5〜6回）。風邪付与あり"}},
       maxCapacity: [12,15,18],
       initialReels: [
-        [],
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 98 /* あまがみ (コスト:2.8) */, 63 /* じゃれつき (コスト:2.4) */],
+        [3 /* ミス (コスト:0) */, 258 /* ★★→★★★ (コスト:4) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 197 /* あまがみ! (コスト:3.6) */, 338 /* じゃれつき! (コスト:4.6) */],
+        [11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 98 /* あまがみ (コスト:2.8) */, 63 /* じゃれつき (コスト:2.4) */, 114 /* ふぶき (コスト:3) */, 515 /* なだれ (コスト:6) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,41,63,98,104,114,197,258,338,371,515]
     },
     {
       id: "OBS00-008",
@@ -110,8 +110,8 @@ const MONSTERS = {
       rarity: 1,
       attribute: "水",
       race: "水族",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"33-35","attack":"33-35","speed":"33-35"},
+      exSkill: {"normal":{"name":"水鉄砲","effect":"威力ランダムの水属性ブレス攻撃"},"super":{"name":"鉄砲水鉄砲","effect":"威力ランダムの水属性ブレス攻撃（威力上昇）"}},
       maxCapacity: [12],
       initialReels: [
         []
@@ -124,8 +124,8 @@ const MONSTERS = {
       rarity: 4,
       attribute: "水",
       race: "水族",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"322-341","attack":"59-62","speed":"59-62"},
+      exSkill: {"normal":{"name":"水鉄砲","effect":"水属性単体ブレス攻撃"},"super":{"name":"鉄砲水鉄砲","effect":"水属性単体ブレス攻撃（威力上昇）"}},
       maxCapacity: [12,15,18,21],
       initialReels: [
         [],
@@ -141,13 +141,13 @@ const MONSTERS = {
       rarity: 1,
       attribute: "水",
       race: "スライム",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"33-35","attack":"8","speed":"50-53"},
+      exSkill: {"normal":{"name":"エサ化","effect":"自身のHPを半分にして味方全員のコマンドレベル+1"},"super":{"name":"エサ化大盛","effect":"自身のHPを半分にして味方全員のコマンドレベル+2"}},
       maxCapacity: [12],
       initialReels: [
-        []
+        [3 /* ミス (コスト:0) */, 3 /* ミス (コスト:0) */, 18 /* EXゲージ+1 (コスト:1) */, 48 /* EXゲージ+2 (コスト:2) */, 124 /* EXゲージ+3 (コスト:3) */, 288 /* EXゲージ+4 (コスト:4) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,18,48,124,288,438,527]
     },
     {
       id: "OBS00-011",
@@ -155,13 +155,13 @@ const MONSTERS = {
       rarity: 1,
       attribute: "火",
       race: "スライム",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"42-44","attack":"8","speed":"56-60"},
+      exSkill: {"normal":{"name":"りゅうかくさん","effect":"味方ドラゴン族全員のコマンドリールを2段階アップ"},"super":{"name":"竜角散","effect":"未入力"}},
       maxCapacity: [12],
       initialReels: [
-        []
+        [3 /* ミス (コスト:0) */, 18 /* EXゲージ+1 (コスト:1) */, 18 /* EXゲージ+1 (コスト:1) */, 48 /* EXゲージ+2 (コスト:2) */, 124 /* EXゲージ+3 (コスト:3) */, 289 /* 逆鱗 (コスト:4) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,18,41,48,124,289]
     },
     {
       id: "OBS00-012",
@@ -169,14 +169,14 @@ const MONSTERS = {
       rarity: 2,
       attribute: "風",
       race: "スライム",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"50-53","attack":"16-17","speed":"59-62"},
+      exSkill: {"normal":{"name":"エサ化","effect":"未入力"},"super":{"name":"エサ化大盛","effect":"未入力"}},
       maxCapacity: [12,15],
       initialReels: [
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 3 /* ミス (コスト:0) */, 104 /* ★→★★ (コスト:3) */, 18 /* EXゲージ+1 (コスト:1) */, 48 /* EXゲージ+2 (コスト:2) */, 124 /* EXゲージ+3 (コスト:3) */],
+        [3 /* ミス (コスト:0) */, 18 /* EXゲージ+1 (コスト:1) */, 48 /* EXゲージ+2 (コスト:2) */, 48 /* EXゲージ+2 (コスト:2) */, 124 /* EXゲージ+3 (コスト:3) */, 288 /* EXゲージ+4 (コスト:4) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,18,48,104,124,288,438,527,551]
     },
     {
       id: "OBS00-013",
@@ -184,15 +184,15 @@ const MONSTERS = {
       rarity: 3,
       attribute: "土",
       race: "スライム",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"76-80","attack":"25-26","speed":"67-71"},
+      exSkill: {"normal":{"name":"エサ化","effect":"未入力"},"super":{"name":"エサ化大盛","effect":"未入力"}},
       maxCapacity: [12,15,18],
       initialReels: [
-        [],
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 3 /* ミス (コスト:0) */, 104 /* ★→★★ (コスト:3) */, 18 /* EXゲージ+1 (コスト:1) */, 48 /* EXゲージ+2 (コスト:2) */, 124 /* EXゲージ+3 (コスト:3) */],
+        [3 /* ミス (コスト:0) */, 258 /* ★★→★★★ (コスト:4) */, 18 /* EXゲージ+1 (コスト:1) */, 48 /* EXゲージ+2 (コスト:2) */, 124 /* EXゲージ+3 (コスト:3) */, 288 /* EXゲージ+4 (コスト:4) */],
+        [3 /* ミス (コスト:0) */, 48 /* EXゲージ+2 (コスト:2) */, 48 /* EXゲージ+2 (コスト:2) */, 124 /* EXゲージ+3 (コスト:3) */, 288 /* EXゲージ+4 (コスト:4) */, 438 /* EXゲージ+5 (コスト:5) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,18,48,104,124,258,288,438,527,551,561]
     },
     {
       id: "OBS00-014",
@@ -200,8 +200,8 @@ const MONSTERS = {
       rarity: 4,
       attribute: "火",
       race: "スライム",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"203-215","attack":"29-31","speed":"70-74"},
+      exSkill: {"normal":{"name":"エサ化","effect":"自身のHPを半分にして味方全体のコマンドレベル+1"},"super":{"name":"エサ化特盛","effect":"自身のHPを1にして味方全体のコマンドレベル+3"}},
       maxCapacity: [12,15,18,21],
       initialReels: [
         [],
@@ -217,13 +217,13 @@ const MONSTERS = {
       rarity: 1,
       attribute: "火",
       race: "ドラゴン",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"63-67","attack":"25-26","speed":"12-13"},
+      exSkill: {"normal":{"name":"ファイアーブレス","effect":"倍率100%の火属性全体ブレス攻撃"},"super":{"name":"業火のいき","effect":"倍率120%の火属性全体ブレス攻撃"}},
       maxCapacity: [12],
       initialReels: [
-        []
+        [11 /* こうげき (コスト:1) */, 11 /* こうげき (コスト:1) */, 11 /* こうげき (コスト:1) */, 11 /* こうげき (コスト:1) */, 60 /* 竜のしっぽ (コスト:2.2) */, 150 /* ファイアーブレス (コスト:3.2) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,60,150]
     },
     {
       id: "OBS00-016",
@@ -231,14 +231,14 @@ const MONSTERS = {
       rarity: 2,
       attribute: "火",
       race: "ドラゴン",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"106-112","attack":"38-40","speed":"16-17"},
+      exSkill: {"normal":{"name":"ファイアーブレス","effect":"火属性全体ブレス攻撃"},"super":{"name":"業火のいき","effect":"火属性全体ブレス攻撃"}},
       maxCapacity: [12,15],
       initialReels: [
         [],
         []
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,60,104,150]
     },
     {
       id: "OBS00-017",
@@ -246,15 +246,15 @@ const MONSTERS = {
       rarity: 3,
       attribute: "火",
       race: "ドラゴン",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"212-224","attack":"47-49","speed":"21-22"},
+      exSkill: {"normal":{"name":"業火のいき","effect":"倍率120%の火属性全体ブレス攻撃"},"super":{"name":"灼熱のいき","effect":"倍率140%の火属性全体ブレス攻撃"}},
       maxCapacity: [12,15,18],
       initialReels: [
         [],
         [],
         []
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,60,104,150,258]
     },
     {
       id: "OBS00-018",
@@ -262,16 +262,16 @@ const MONSTERS = {
       rarity: 4,
       attribute: "火",
       race: "ドラゴン",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"297-314","attack":"61-64","speed":"28-29"},
+      exSkill: {"normal":{"name":"スカーレット・フレア","effect":"倍率160%の火属性全体ブレス攻撃"},"super":{"name":"クリムゾン・フレア","effect":"倍率200%の火属性全体ブレス攻撃"}},
       maxCapacity: [12,15,18,21],
       initialReels: [
-        [],
-        [],
-        [],
-        []
+        [104 /* ★→★★ (コスト:3) */, 11 /* こうげき (コスト:1) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 60 /* 竜のしっぽ (コスト:2.2) */, 150 /* ファイアーブレス (コスト:3.2) */],
+        [258 /* ★★→★★★ (コスト:4) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 60 /* 竜のしっぽ (コスト:2.2) */, 150 /* ファイアーブレス (コスト:3.2) */, 150 /* ファイアーブレス (コスト:3.2) */],
+        [408 /* ★★★→★★★★ (コスト:5) */, 60 /* 竜のしっぽ (コスト:2.2) */, 60 /* 竜のしっぽ (コスト:2.2) */, 150 /* ファイアーブレス (コスト:3.2) */, 150 /* ファイアーブレス (コスト:3.2) */, 150 /* ファイアーブレス (コスト:3.2) */],
+        [11 /* こうげき (コスト:1) */, 60 /* 竜のしっぽ (コスト:2.2) */, 150 /* ファイアーブレス (コスト:3.2) */, 150 /* ファイアーブレス (コスト:3.2) */, 488 /* 業火のいき (コスト:5.6) */, 488 /* 業火のいき (コスト:5.6) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,4,11,22,29,38,41,60,104,150,258,264,408,488]
     },
     {
       id: "OBS00-019",
@@ -279,14 +279,14 @@ const MONSTERS = {
       rarity: 2,
       attribute: "火",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"127-134","attack":"50-53","speed":"42-44"},
+      exSkill: {"normal":{"name":"赤の正剣","effect":"倍率200%の無属性単体物理攻撃"},"super":{"name":"赤の聖剣","effect":"倍率250%の無属性単体物理攻撃"}},
       maxCapacity: [12,15],
       initialReels: [
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 104 /* ★→★★ (コスト:3) */, 259 /* 会心の一撃 (コスト:4) */],
+        [3 /* ミス (コスト:0) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 31 /* 召喚★ (コスト:1.6) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,31,41,104,259]
     },
     {
       id: "OBS00-020",
@@ -294,15 +294,15 @@ const MONSTERS = {
       rarity: 3,
       attribute: "火",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"229-242","attack":"59-62","speed":"46-49"},
+      exSkill: {"normal":{"name":"赤騎士の正剣","effect":"倍率300%の無属性単体物理攻撃"},"super":{"name":"赤騎士の聖剣","effect":"倍率350%の無属性単体物理攻撃"}},
       maxCapacity: [12,15,18],
       initialReels: [
-        [],
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 104 /* ★→★★ (コスト:3) */, 259 /* 会心の一撃 (コスト:4) */],
+        [3 /* ミス (コスト:0) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 258 /* ★★→★★★ (コスト:4) */, 31 /* 召喚★ (コスト:1.6) */],
+        [41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 259 /* 会心の一撃 (コスト:4) */, 339 /* レッドスラッシュ (コスト:4.6) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,29,31,41,104,258,259,339]
     },
     {
       id: "OBS00-021",
@@ -310,14 +310,14 @@ const MONSTERS = {
       rarity: 2,
       attribute: "風",
       race: "魔法使い",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"76-80","attack":"55-58","speed":"55-58"},
+      exSkill: {"normal":{"name":"ウィンドカッター","effect":"倍率90%の風属性全体魔法攻撃"},"super":{"name":"ウィンドカッタータイフーン","effect":"倍率120%の風属性全体魔法攻撃"}},
       maxCapacity: [12,15],
       initialReels: [
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 15 /* ウィンド (コスト:1) */, 45 /* ウィンド! (コスト:2) */, 104 /* ★→★★ (コスト:3) */, 46 /* ウィンドバースト (コスト:2) */],
+        [3 /* ミス (コスト:0) */, 45 /* ウィンド! (コスト:2) */, 45 /* ウィンド! (コスト:2) */, 46 /* ウィンドバースト (コスト:2) */, 46 /* ウィンドバースト (コスト:2) */, 427 /* エアロブースト (コスト:5) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,15,22,45,46,104,427]
     },
     {
       id: "OBS00-022",
@@ -325,15 +325,15 @@ const MONSTERS = {
       rarity: 3,
       attribute: "風",
       race: "魔法使い",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"169-179","attack":"59-62","speed":"59-62"},
+      exSkill: {"normal":{"name":"ウィンドカッタータイフーン","effect":"倍率120%の風属性全体魔法攻撃"},"super":{"name":"ウィンドカッターハリケーン","effect":"倍率160%の風属性全体魔法攻撃"}},
       maxCapacity: [12,15,18],
       initialReels: [
-        [],
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 15 /* ウィンド (コスト:1) */, 45 /* ウィンド! (コスト:2) */, 104 /* ★→★★ (コスト:3) */, 46 /* ウィンドバースト (コスト:2) */],
+        [3 /* ミス (コスト:0) */, 45 /* ウィンド! (コスト:2) */, 46 /* ウィンドバースト (コスト:2) */, 116 /* ウィンドバースト! (コスト:3) */, 258 /* ★★→★★★ (コスト:4) */, 427 /* エアロブースト (コスト:5) */],
+        [15 /* ウィンド (コスト:1) */, 45 /* ウィンド! (コスト:2) */, 108 /* ウィンド!! (コスト:3) */, 273 /* ウィンドバースト!! (コスト:4) */, 427 /* エアロブースト (コスト:5) */, 410 /* ウィンドブースト (コスト:5) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,15,22,29,41,45,46,104,108,116,258,273,410,427]
     },
     {
       id: "OBS00-023",
@@ -341,14 +341,14 @@ const MONSTERS = {
       rarity: 2,
       attribute: "土",
       race: "機械",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"186-197","attack":"38-40","speed":"29-31"},
+      exSkill: {"normal":{"name":"リカバリーシステム起動","effect":"味方全員のHPを50回復"},"super":{"name":"リカバリーシステム暴走","effect":"味方全員のHPを70回復"}},
       maxCapacity: [12,15],
       initialReels: [
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 23 /* チャージ (コスト:1) */, 104 /* ★→★★ (コスト:3) */, 348 /* キュアレスキュー (コスト:4.6) */],
+        [3 /* ミス (コスト:0) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 152 /* キュアサポート (コスト:3.2) */, 348 /* キュアレスキュー (コスト:4.6) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,23,41,104,152,259,348]
     },
     {
       id: "OBS00-024",
@@ -356,15 +356,15 @@ const MONSTERS = {
       rarity: 3,
       attribute: "土",
       race: "機械",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"280-296","attack":"42-44","speed":"33-35"},
+      exSkill: {"normal":{"name":"ヒーリングシステム起動","effect":"味方全員のHPを60回復"},"super":{"name":"ヒーリングシステム暴走","effect":"味方全員のHPを100回復"}},
       maxCapacity: [12,15,18],
       initialReels: [
         [],
         [],
         []
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,19,23,30,41,104,152,258,259,290,348]
     },
     {
       id: "OBS00-025",
@@ -372,14 +372,14 @@ const MONSTERS = {
       rarity: 2,
       attribute: "水",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"131-139","attack":"46-49","speed":"47-50"},
+      exSkill: {"normal":{"name":"蒼き氷刃","effect":"氷属性単体攻撃（約200%）。対象の防御力を3ターン20%ダウン"},"super":{"name":"蒼き光刃","effect":"氷属性単体攻撃（約250%）。対象の防御力を3ターン20%ダウン"}},
       maxCapacity: [12,15],
       initialReels: [
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 104 /* ★→★★ (コスト:3) */, 259 /* 会心の一撃 (コスト:4) */],
+        [3 /* ミス (コスト:0) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 126 /* コールドブレード (コスト:3) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,41,104,126,259]
     },
     {
       id: "OBS00-026",
@@ -387,15 +387,15 @@ const MONSTERS = {
       rarity: 3,
       attribute: "水",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"220-233","attack":"51-54","speed":"49-52"},
+      exSkill: {"normal":{"name":"霧雨の氷刃","effect":"倍率250%の氷属性単体物理攻撃。対象の防御力を3ターン20%ダウン"},"super":{"name":"暴雨の光刃","effect":"倍率300%の氷属性単体物理攻撃。対象の防御力を3ターン20%ダウン"}},
       maxCapacity: [12,15,18],
       initialReels: [
         [],
         [],
         []
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,29,41,104,126,258,259,428]
     },
     {
       id: "OBS00-027",
@@ -403,14 +403,14 @@ const MONSTERS = {
       rarity: 2,
       attribute: "水",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"84-89","attack":"45-48","speed":"53-56"},
+      exSkill: {"normal":{"name":"スプラッシュスピアー","effect":"敵ランダムへ水属性多段攻撃（倍率50%で4回）"},"super":{"name":"スプラッシュピアース","effect":"敵ランダムへ水属性多段攻撃（倍率50%で6回）"}},
       maxCapacity: [12,15],
       initialReels: [
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 104 /* ★→★★ (コスト:3) */, 259 /* 会心の一撃 (コスト:4) */],
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 196 /* ピアース (コスト:3.6) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,41,104,196,259]
     },
     {
       id: "OBS00-028",
@@ -418,15 +418,15 @@ const MONSTERS = {
       rarity: 3,
       attribute: "水",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"178-188","attack":"49-52","speed":"57-61"},
+      exSkill: {"normal":{"name":"フラッシュピアースラッシュ","effect":"敵ランダムへ水属性多段物理攻撃（倍率60%で4回）。ヒットした敵の物理攻撃力を30%ダウン"},"super":{"name":"フォトンピアースラッシュ","effect":"敵ランダムへ水属性多段物理攻撃（倍率60%で6回）。ヒットした敵の物理攻撃力を30%ダウン"}},
       maxCapacity: [12,15,18],
       initialReels: [
-        [],
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 104 /* ★→★★ (コスト:3) */, 259 /* 会心の一撃 (コスト:4) */],
+        [3 /* ミス (コスト:0) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 258 /* ★★→★★★ (コスト:4) */, 196 /* ピアース (コスト:3.6) */],
+        [41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 196 /* ピアース (コスト:3.6) */, 124 /* EXゲージ+3 (コスト:3) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,29,41,104,124,196,258,259,288]
     },
     {
       id: "OBS00-029",
@@ -434,12 +434,12 @@ const MONSTERS = {
       rarity: 2,
       attribute: "土",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"152-161","attack":"55-58","speed":"16-17"},
+      exSkill: {"normal":{"name":"スカルグラインド","effect":"倍率130%の無属性全体攻撃"},"super":{"name":"ジャイアントスカルグラインド","effect":"倍率140%の無属性全体攻撃"}},
       maxCapacity: [12,15],
       initialReels: [
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 3 /* ミス (コスト:0) */, 3 /* ミス (コスト:0) */, 259 /* 会心の一撃 (コスト:4) */, 104 /* ★→★★ (コスト:3) */, 259 /* 会心の一撃 (コスト:4) */],
+        [3 /* ミス (コスト:0) */, 3 /* ミス (コスト:0) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 259 /* 会心の一撃 (コスト:4) */]
       ],
       availableSkillIds: []
     },
@@ -449,8 +449,8 @@ const MONSTERS = {
       rarity: 3,
       attribute: "土",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"237-251","attack":"59-62","speed":"18-19"},
+      exSkill: {"normal":{"name":"スカルスクラップ","effect":"倍率160%の無属性全体物理攻撃。発動後2ターン自分の攻撃力+15"},"super":{"name":"ジャイアントスカルスクラップ","effect":"倍率180%の無属性全体物理攻撃。発動後2ターン自分の攻撃力+15"}},
       maxCapacity: [12,15,18],
       initialReels: [
         [],
@@ -465,8 +465,8 @@ const MONSTERS = {
       rarity: 4,
       attribute: "土",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"322-341","attack":"63-67","speed":"21-22"},
+      exSkill: {"normal":{"name":"ドゥームクラッシャー","effect":"倍率160%の無属性全体物理攻撃。2ターン自身の攻撃力+20"},"super":{"name":"ジャイアントドゥームクラッシャー","effect":"倍率180%の無属性全体物理攻撃。2ターン自身の攻撃力+20"}},
       maxCapacity: [12,15,18,21],
       initialReels: [
         [],
@@ -482,14 +482,14 @@ const MONSTERS = {
       rarity: 2,
       attribute: "風",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"118-125","attack":"63-67","speed":"16-17"},
+      exSkill: {"normal":{"name":"急所撃ち","effect":"単体選択・無属性物理攻撃。確率で麻痺"},"super":{"name":"極みの急所撃ち","effect":"単体選択・無属性物理攻撃。確率で麻痺"}},
       maxCapacity: [12,15],
       initialReels: [
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 109 /* 狙い撃ち (コスト:3) */, 104 /* ★→★★ (コスト:3) */, 249 /* フェザーキラー (コスト:3.8) */],
+        [11 /* こうげき (コスト:1) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 249 /* フェザーキラー (コスト:3.8) */, 249 /* フェザーキラー (コスト:3.8) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,41,104,109,249,259]
     },
     {
       id: "OBS00-033",
@@ -497,15 +497,15 @@ const MONSTERS = {
       rarity: 3,
       attribute: "風",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"212-224","attack":"69-73","speed":"21-22"},
+      exSkill: {"normal":{"name":"弩級一斉射撃","effect":"倍率90%の無属性全体物理攻撃。生存味方1体につき+50%、弓使い味方でさらに加算"},"super":{"name":"超弩級一斉射撃","effect":"倍率90%の無属性全体物理攻撃。生存味方1体につき+50%、弓使い味方でさらに加算"}},
       maxCapacity: [12,15,18],
       initialReels: [
-        [],
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 109 /* 狙い撃ち (コスト:3) */, 104 /* ★→★★ (コスト:3) */, 249 /* フェザーキラー (コスト:3.8) */],
+        [3 /* ミス (コスト:0) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 249 /* フェザーキラー (コスト:3.8) */, 258 /* ★★→★★★ (コスト:4) */, 249 /* フェザーキラー (コスト:3.8) */],
+        [11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 109 /* 狙い撃ち (コスト:3) */, 259 /* 会心の一撃 (コスト:4) */, 372 /* 急所撃ち (コスト:4.8) */, 372 /* 急所撃ち (コスト:4.8) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,29,41,104,109,249,258,259,372]
     },
     {
       id: "OBS00-034",
@@ -513,8 +513,8 @@ const MONSTERS = {
       rarity: 4,
       attribute: "風",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"263-278","attack":"73-78","speed":"29-31"},
+      exSkill: {"normal":{"name":"超弩級一斉射撃","effect":"倍率90%の無属性全体物理攻撃。生存味方1体につき+50%、弓使い味方1体につき+100%"},"super":{"name":"超絶弩級一斉射撃","effect":"倍率150%の無属性全体物理攻撃。生存味方1体につき+50%、弓使い味方1体につき+100%"}},
       maxCapacity: [12,15,18,21],
       initialReels: [
         [],
@@ -522,7 +522,7 @@ const MONSTERS = {
         [],
         []
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,29,38,41,104,109,249,258,259,372,408,516]
     },
     {
       id: "OBS00-035",
@@ -530,8 +530,8 @@ const MONSTERS = {
       rarity: 2,
       attribute: "特殊",
       race: "ドラゴン",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"101-107","attack":"46-49","speed":"38-40"},
+      exSkill: {"normal":{"name":"デオフラッシュ","effect":"倍率120%の無属性全体魔法攻撃"},"super":{"name":"デオスパーク","effect":"倍率130%の無属性全体魔法攻撃"}},
       maxCapacity: [12,15],
       initialReels: [
         [],
@@ -545,8 +545,8 @@ const MONSTERS = {
       rarity: 3,
       attribute: "特殊",
       race: "ドラゴン",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"212-224","attack":"55-58","speed":"42-44"},
+      exSkill: {"normal":{"name":"デオスパーク","effect":"倍率130%の無属性全体魔法攻撃"},"super":{"name":"デオストーム","effect":"倍率160%の無属性全体魔法攻撃"}},
       maxCapacity: [12,15,18],
       initialReels: [
         [],
@@ -561,8 +561,8 @@ const MONSTERS = {
       rarity: 4,
       attribute: "特殊",
       race: "ドラゴン",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"314-332","attack":"63-67","speed":"46-49"},
+      exSkill: {"normal":{"name":"X.E.N.O.バースト","effect":"倍率190%の無属性全体魔法攻撃"},"super":{"name":"X.E.N.O.インパクト","effect":"倍率200%の無属性全体魔法攻撃"}},
       maxCapacity: [12,15,18,21],
       initialReels: [
         [],
@@ -578,14 +578,14 @@ const MONSTERS = {
       rarity: 2,
       attribute: "火",
       race: "召喚士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"114-121","attack":"46-49","speed":"42-44"},
+      exSkill: {"normal":{"name":"詠唱召喚【超火】★★★","effect":"1ターン溜めて火属性限定で全能力を強化して召喚。召喚ターンは再行動"},"super":{"name":"詠唱召喚【絶火】★★★","effect":"1ターン溜めて火属性限定で全能力を強化して召喚。召喚ターンは再行動"}},
       maxCapacity: [12,15],
       initialReels: [
-        [],
-        []
+        [12 /* ファイア (コスト:1) */, 12 /* ファイア (コスト:1) */, 42 /* ファイア! (コスト:2) */, 153 /* 召喚★★ (コスト:3.2) */, 104 /* ★→★★ (コスト:3) */, 155 /* 詠唱召喚【羽】★★ (コスト:3.2) */],
+        [12 /* ファイア (コスト:1) */, 42 /* ファイア! (コスト:2) */, 42 /* ファイア! (コスト:2) */, 105 /* ファイア!! (コスト:3) */, 153 /* 召喚★★ (コスト:3.2) */, 154 /* 詠唱召喚【剣】★★ (コスト:3.2) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,12,22,42,104,105,153,154,155,156]
     },
     {
       id: "OBS00-039",
@@ -593,8 +593,8 @@ const MONSTERS = {
       rarity: 3,
       attribute: "火",
       race: "召喚士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"195-206","attack":"50-53","speed":"50-53"},
+      exSkill: {"normal":{"name":"詠唱召喚【超火】★★★★","effect":"1ターン溜めて召喚（HP1.3倍・攻撃1.3倍）"},"super":{"name":"詠唱召喚【絶火】★★★★","effect":"1ターン溜めて召喚（HP1.3倍・攻撃1.4倍・素早さ2倍）"}},
       maxCapacity: [12,15,18],
       initialReels: [
         [],
@@ -609,8 +609,8 @@ const MONSTERS = {
       rarity: 4,
       attribute: "火",
       race: "召喚士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"280-296","attack":"55-58","speed":"59-62"},
+      exSkill: {"normal":{"name":"神器召喚【絶火】★★★★","effect":"1ターン溜めて召喚（HP強化1.6倍）"},"super":{"name":"神器召喚【獄火】★★★★","effect":"1ターン溜めて召喚（HP強化1.6倍）"}},
       maxCapacity: [12,15,18,21],
       initialReels: [
         [],
@@ -626,13 +626,13 @@ const MONSTERS = {
       rarity: 3,
       attribute: "土",
       race: "召喚士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"235-249","attack":"48-51","speed":"42-44"},
+      exSkill: {"normal":{"name":"呪唱召喚【超土】★★★★","effect":"土属性限定の呪唱召喚。2ターンで死亡する呪い付き"},"super":{"name":"呪唱召喚【絶土】★★★★","effect":"土属性限定の呪唱召喚。2ターンで死亡する呪い付き"}},
       maxCapacity: [12,15,18],
       initialReels: [
-        [],
-        [],
-        []
+        [14 /* ロック (コスト:1) */, 14 /* ロック (コスト:1) */, 44 /* ロック! (コスト:2) */, 153 /* 召喚★★ (コスト:3.2) */, 104 /* ★→★★ (コスト:3) */, 157 /* 呪唱召喚【牙】★★ (コスト:3.2) */],
+        [14 /* ロック (コスト:1) */, 44 /* ロック! (コスト:2) */, 153 /* 召喚★★ (コスト:3.2) */, 158 /* 呪唱召喚【足】★★ (コスト:3.2) */, 258 /* ★★→★★★ (コスト:4) */, 159 /* 呪唱召喚【体】★★ (コスト:3.2) */],
+        [14 /* ロック (コスト:1) */, 44 /* ロック! (コスト:2) */, 44 /* ロック! (コスト:2) */, 387 /* 呪唱召喚【牙】★★★ (コスト:4.8) */, 388 /* 呪唱召喚【足】★★★ (コスト:4.8) */, 389 /* 呪唱召喚【体】★★★ (コスト:4.8) */]
       ],
       availableSkillIds: []
     },
@@ -642,8 +642,8 @@ const MONSTERS = {
       rarity: 3,
       attribute: "風",
       race: "幻獣",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"233-247","attack":"46-49","speed":"55-58"},
+      exSkill: {"normal":{"name":"雷激走","effect":"威力50%程度の雷属性ランダム物理攻撃（5発）。確率で麻痺"},"super":{"name":"轟雷激走","effect":"威力50%程度の雷属性ランダム物理攻撃（6発）。確率で麻痺"}},
       maxCapacity: [12,15,18],
       initialReels: [
         [],
@@ -658,8 +658,8 @@ const MONSTERS = {
       rarity: 4,
       attribute: "火",
       race: "悪魔",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"203-215","attack":"69-73","speed":"50-53"},
+      exSkill: {"normal":{"name":"ヴィナシュニルティヤ","effect":"倍率60%×多段の火属性ランダム物理攻撃（4〜7ヒット）"},"super":{"name":"大破壊の舞踏","effect":"倍率60%×多段の火属性ランダム物理攻撃（7〜9ヒット）"}},
       maxCapacity: [12,15,18,21],
       initialReels: [
         [],
@@ -675,16 +675,16 @@ const MONSTERS = {
       rarity: 4,
       attribute: "火",
       race: "悪魔",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"271-287","attack":"67-71","speed":"21-22"},
+      exSkill: {"normal":{"name":"灼熱の旋風","effect":"倍率140%の火・闇属性全体魔法攻撃"},"super":{"name":"炎獄の旋風","effect":"倍率160%の火・闇属性全体魔法攻撃"}},
       maxCapacity: [12,15,18,21],
       initialReels: [
-        [],
-        [],
-        [],
-        []
+        [4 /* ほほえんでいる (コスト:0) */, 4 /* ほほえんでいる (コスト:0) */, 11 /* こうげき (コスト:1) */, 104 /* ★→★★ (コスト:3) */, 104 /* ★→★★ (コスト:3) */, 378 /* 魔王の一撃 (コスト:4.8) */],
+        [4 /* ほほえんでいる (コスト:0) */, 4 /* ほほえんでいる (コスト:0) */, 258 /* ★★→★★★ (コスト:4) */, 258 /* ★★→★★★ (コスト:4) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */],
+        [4 /* ほほえんでいる (コスト:0) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 408 /* ★★★→★★★★ (コスト:5) */, 408 /* ★★★→★★★★ (コスト:5) */, 409 /* 必殺の一撃 (コスト:5) */],
+        [0 /* ★★★★→★ (コスト:-2.6) */, 433 /* 燃ゆる地獄 (コスト:5) */, 433 /* 燃ゆる地獄 (コスト:5) */, 433 /* 燃ゆる地獄 (コスト:5) */, 433 /* 燃ゆる地獄 (コスト:5) */, 433 /* 燃ゆる地獄 (コスト:5) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [0,4,11,22,29,38,41,104,258,259,340,378,408,409,433]
     },
     {
       id: "OBS00-045",
@@ -692,8 +692,8 @@ const MONSTERS = {
       rarity: 1,
       attribute: "土",
       race: "ドラゴン",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"118-125","attack":"33-35","speed":"2"},
+      exSkill: {"normal":{"name":"ボディプレス","effect":"倍率60%の無属性ランダム物理攻撃（4回）。確率で麻痺"},"super":{"name":"キロトンプレス","effect":"倍率60%の無属性ランダム物理攻撃（5回）。確率で麻痺"}},
       maxCapacity: [12],
       initialReels: [
         []
@@ -707,7 +707,7 @@ const MONSTERS = {
       attribute: "土",
       race: "ドラゴン",
       stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      exSkill: {"normal":{"name":"キロトンプレス","effect":"未入力"},"super":{"name":"メガトンプレス","effect":"未入力"}},
       maxCapacity: [12,15],
       initialReels: [
         [],
@@ -721,8 +721,8 @@ const MONSTERS = {
       rarity: 3,
       attribute: "土",
       race: "ドラゴン",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"314-332","attack":"50-53","speed":"12-13"},
+      exSkill: {"normal":{"name":"メガトンプレス","effect":"倍率60%の無属性ランダム物理攻撃（6回）。確率で麻痺"},"super":{"name":"ギガトンプレス","effect":"倍率60%の無属性ランダム物理攻撃（7回）。確率で麻痺"}},
       maxCapacity: [12,15,18],
       initialReels: [
         [],
@@ -738,7 +738,7 @@ const MONSTERS = {
       attribute: "土",
       race: "ドラゴン",
       stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      exSkill: {"normal":{"name":"地割れ","effect":"未入力"},"super":{"name":"大地割れ","effect":"未入力"}},
       maxCapacity: [12,15,18,21],
       initialReels: [
         [],
@@ -754,14 +754,14 @@ const MONSTERS = {
       rarity: 2,
       attribute: "水",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"118-125","attack":"49-52","speed":"33-35"},
+      exSkill: {"normal":{"name":"フローレスエッジストーム","effect":"敵1体に倍率130%の水属性物理攻撃。3ターン防御アップ（被ダメージ30%軽減）"},"super":{"name":"パーフェクトエッジストーム","effect":"敵1体に倍率150%の水属性物理攻撃。3ターン防御アップ（被ダメージ50%軽減）"}},
       maxCapacity: [12,15],
       initialReels: [
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 104 /* ★→★★ (コスト:3) */, 259 /* 会心の一撃 (コスト:4) */],
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 281 /* ウェーブスラッシュ (コスト:4) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,41,104,259,281]
     },
     {
       id: "OBS00-050",
@@ -769,15 +769,15 @@ const MONSTERS = {
       rarity: 3,
       attribute: "水",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"212-224","attack":"54-57","speed":"40-43"},
+      exSkill: {"normal":{"name":"フローレスエッジハリケーン","effect":"敵1体に約170%の水属性物理攻撃。3ターン防御アップ（被ダメージ55%軽減）"},"super":{"name":"パーフェクトエッジハリケーン","effect":"敵1体に約200%の水属性物理攻撃。3ターン防御アップ（被ダメージ70%軽減）"}},
       maxCapacity: [12,15,18],
       initialReels: [
         [],
         [],
         []
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,29,41,104,258,259,281,471]
     },
     {
       id: "OBS00-051",
@@ -785,8 +785,8 @@ const MONSTERS = {
       rarity: 3,
       attribute: "水",
       race: "獣",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"216-229","attack":"46-49","speed":"67-71"},
+      exSkill: {"normal":{"name":"女王の差し押さえ命令","effect":"敵全体のコマンドレベル-2、3ターン攻撃力25%ダウン"},"super":{"name":"女王の没収命令","effect":"敵全体のコマンドレベル-3、3ターン攻撃力50%ダウン"}},
       maxCapacity: [12,15,18],
       initialReels: [
         [],
@@ -801,8 +801,8 @@ const MONSTERS = {
       rarity: 4,
       attribute: "水",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"288-305","attack":"57-61","speed":"55-58"},
+      exSkill: {"normal":{"name":"猛将暴雨刃","effect":"氷属性単体物理攻撃（約300%）。3ターン対象の防御力約40%ダウン"},"super":{"name":"猛将轟雷刃","effect":"氷属性単体物理攻撃（約350%）。3ターン対象の防御力約40%ダウン"}},
       maxCapacity: [12,15,18,21],
       initialReels: [
         [],
@@ -833,7 +833,7 @@ const MONSTERS = {
       attribute: "風",
       race: "機械",
       stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      exSkill: {"normal":{"name":"スター攻撃","effect":"ランダム複数攻撃"},"super":{"name":"Bigスター攻撃","effect":"ランダム複数攻撃"}},
       maxCapacity: [12,15,18,21],
       initialReels: [
         [],
@@ -849,14 +849,14 @@ const MONSTERS = {
       rarity: 2,
       attribute: "火",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"113-125","attack":"53-56","speed":"25-26"},
+      exSkill: {"normal":{"name":"虚無の黒剣","effect":"倍率140%の闇属性全体物理攻撃"},"super":{"name":"無限の黒剣","effect":"倍率160%の闇属性全体物理攻撃"}},
       maxCapacity: [12,15],
       initialReels: [
-        [],
-        []
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 104 /* ★→★★ (コスト:3) */, 259 /* 会心の一撃 (コスト:4) */],
+        [3 /* ミス (コスト:0) */, 11 /* こうげき (コスト:1) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */, 259 /* 会心の一撃 (コスト:4) */, 208 /* 闇の閃光 (コスト:3.6) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,41,104,208,259]
     },
     {
       id: "OBS00-056",
@@ -864,15 +864,15 @@ const MONSTERS = {
       rarity: 3,
       attribute: "火",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"225-238","attack":"62-65","speed":"33-35"},
+      exSkill: {"normal":{"name":"虚無の闇","effect":"倍率140%の闇属性全体物理攻撃。対象の魔法攻撃力を3ターン10%ダウン"},"super":{"name":"無限の闇","effect":"倍率170%の闇属性全体物理攻撃。対象の魔法攻撃力を3ターン30%ダウン"}},
       maxCapacity: [12,15,18],
       initialReels: [
         [],
         [],
         []
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,29,41,104,208,258,259,341]
     },
     {
       id: "OBS00-057",
@@ -880,8 +880,8 @@ const MONSTERS = {
       rarity: 4,
       attribute: "火",
       race: "戦士",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"280-296","attack":"66-70","speed":"42-44"},
+      exSkill: {"normal":{"name":"虚無の終焉","effect":"倍率150%の闇属性全体物理攻撃。対象の攻撃力を3ターン10%ダウン"},"super":{"name":"無限の終焉","effect":"倍率180%の闇属性全体物理攻撃。対象の攻撃力を3ターン30%ダウン"}},
       maxCapacity: [12,15,18,21],
       initialReels: [
         [],
@@ -889,7 +889,7 @@ const MONSTERS = {
         [],
         []
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,29,38,41,104,208,258,259,341,349,408,409]
     },
     {
       id: "OBS00-058",
@@ -897,8 +897,8 @@ const MONSTERS = {
       rarity: 3,
       attribute: "風",
       race: "幻獣",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"186-197","attack":"63-67","speed":"63-67"},
+      exSkill: {"normal":{"name":"雷激走","effect":"未入力"},"super":{"name":"轟雷激走","effect":"未入力"}},
       maxCapacity: [12,15,18],
       initialReels: [
         [],
@@ -913,16 +913,16 @@ const MONSTERS = {
       rarity: 4,
       attribute: "火",
       race: "悪魔",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: {"normal":{"name":"未入力","effect":"未入力"},"super":{"name":"未入力","effect":"未入力"}},
+      stats: {"hp":"254-269","attack":"72-76","speed":"25-26"},
+      exSkill: {"normal":{"name":"ヘルファイア","effect":"倍率130%の火属性全体魔法攻撃"},"super":{"name":"ヘルインフェルノ","effect":"倍率140%の火属性全体魔法攻撃"}},
       maxCapacity: [12,15,18,21],
       initialReels: [
-        [],
-        [],
-        [],
-        []
+        [4 /* ほほえんでいる (コスト:0) */, 4 /* ほほえんでいる (コスト:0) */, 104 /* ★→★★ (コスト:3) */, 104 /* ★→★★ (コスト:3) */, 41 /* こうげき! (コスト:2) */, 31 /* 召喚★ (コスト:1.6) */],
+        [4 /* ほほえんでいる (コスト:0) */, 4 /* ほほえんでいる (コスト:0) */, 258 /* ★★→★★★ (コスト:4) */, 258 /* ★★→★★★ (コスト:4) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */],
+        [409 /* 必殺の一撃 (コスト:5) */, 409 /* 必殺の一撃 (コスト:5) */, 408 /* ★★★→★★★★ (コスト:5) */, 408 /* ★★★→★★★★ (コスト:5) */, 41 /* こうげき! (コスト:2) */, 41 /* こうげき! (コスト:2) */],
+        [0 /* ★★★★→★ (コスト:-2.6) */, 378 /* 魔王の一撃 (コスト:4.8) */, 378 /* 魔王の一撃 (コスト:4.8) */, 378 /* 魔王の一撃 (コスト:4.8) */, 378 /* 魔王の一撃 (コスト:4.8) */, 378 /* 魔王の一撃 (コスト:4.8) */]
       ],
-      availableSkillIds: []
+      availableSkillIds: [0,4,11,22,29,31,38,41,104,258,259,327,378,408,409,504]
     },
     {
       id: "OBS00-060",
