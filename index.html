@@ -71,6 +71,14 @@
       </div>
     </div>
 
+    <!-- キャパシティ色付けの凡例 -->
+    <div style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; margin-bottom: 0.75rem; font-size: 0.75rem; color: #94a3b8;">
+      <span><span style="display: inline-block; width: 0.75rem; height: 0.75rem; border-radius: 0.25rem; background: hsl(150, 70%, 45%); vertical-align: -0.1rem;"></span> 最低キャパ以下（全個体で入る）</span>
+      <span><span style="display: inline-block; width: 0.75rem; height: 0.75rem; border-radius: 0.25rem; background: linear-gradient(90deg, hsl(55, 90%, 50%), hsl(15, 90%, 50%)); vertical-align: -0.1rem;"></span> 最低キャパ〜コマ潜キャパ（コマ潜寄りほど赤く）</span>
+      <span><span style="display: inline-block; width: 0.75rem; height: 0.75rem; border-radius: 0.25rem; background: #f43f5e; vertical-align: -0.1rem;"></span> コマ潜キャパ超過</span>
+      <span>※最低キャパはコマ潜キャパ×0.95（約-5%）の推定値。メーター上の白線が最低キャパの位置です。</span>
+    </div>
+
     <!-- 各リールを表示するコンテナ -->
     <div id="reelsContainer" class="grid-reels"></div>
 
@@ -336,6 +344,26 @@
         const usagePercent = maxCap > 0 ? Math.min(100, (usedCap / maxCap) * 100) : 0;
         const isOver = maxCap > 0 && usedCap > maxCap;
 
+        // 最低キャパ（推定）: コマ潜キャパの約-5%（最大と最小の差の仮説に基づく）
+        const minCap = maxCap > 0 ? maxCap * 0.95 : 0;
+        // 色付け: 最低キャパ以下=緑、最低〜コマ潜=黄→橙赤のグラデーション、超過=赤
+        let capColor = '#fbbf24';
+        let capStatus = '';
+        if (maxCap > 0) {
+          if (isOver) {
+            capColor = '#f43f5e';
+            capStatus = '超過';
+          } else if (usedCap <= minCap) {
+            capColor = 'hsl(150, 70%, 45%)';
+            capStatus = '全個体OK';
+          } else {
+            const t = Math.min(1, Math.max(0, (usedCap - minCap) / (maxCap - minCap)));
+            const hue = 55 - 40 * t; // 黄(55) → 橙赤(15)
+            capColor = `hsl(${hue}, 90%, 50%)`;
+            capStatus = 'コマ潜寄り';
+          }
+        }
+
         const reelCard = document.createElement('div');
         reelCard.className = 'glass-card';
 
@@ -359,13 +387,17 @@
           <div>
             <div class="reel-header">
               <span class="reel-title">★${reelIdx + 1} <span style="font-size: 0.75rem; color: #94a3b8; font-weight: normal;">リール</span></span>
-              <span class="cap-badge ${isOver ? 'over' : ''}">
-                ${usedCap.toFixed(1)} / ${maxCap > 0 ? maxCap.toFixed(1) : '未設定'}
+              <span class="cap-badge ${isOver ? 'over' : ''}" style="border: 1px solid ${capColor}; color: ${capColor};" title="最低キャパ（推定）: ${maxCap > 0 ? minCap.toFixed(1) : '未設定'} / コマ潜キャパ: ${maxCap > 0 ? maxCap.toFixed(1) : '未設定'}">
+                ${usedCap.toFixed(1)} / ${maxCap > 0 ? maxCap.toFixed(1) : '未設定'}${capStatus ? `（${capStatus}）` : ''}
               </span>
             </div>
+            <div style="font-size: 0.7rem; color: #94a3b8; margin-bottom: 0.25rem;">
+              最低キャパ（推定）: ${maxCap > 0 ? minCap.toFixed(1) : '未設定'}
+            </div>
 
-            <div class="meter-bg">
-              <div class="meter-fill ${isOver ? 'over' : ''}" style="width: ${maxCap > 0 ? usagePercent : 0}%"></div>
+            <div class="meter-bg" style="position: relative;">
+              <div class="meter-fill ${isOver ? 'over' : ''}" style="width: ${maxCap > 0 ? usagePercent : 0}%; background: ${capColor};"></div>
+              ${maxCap > 0 ? `<div style="position: absolute; top: 0; bottom: 0; left: 95%; width: 2px; background: #f8fafc;" title="最低キャパ（推定）: ${minCap.toFixed(1)}"></div>` : ''}
             </div>
 
             <div class="slot-list">
