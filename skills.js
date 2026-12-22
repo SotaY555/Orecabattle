@@ -469,7 +469,7 @@ const SKILLS = {
   467: { name: "麻酔", cost: 5.0, type: "サポート", color: "金", comment: "コストに?あり。実測例: Dr.フランケン" },
   468: { name: "邪神の一撃", cost: 5.2, type: "物理", color: "金", comment: "実測例: 邪神バスカー" },
   469: { name: "あぶない焚塵", cost: 5.2, type: "魔法", color: "金", comment: "実測例: 導きの精霊イブリス" },
-  470: { name: "輝く風", cost: 5.2, type: "魔法", color: "金", comment: "倍率135%の風属性全体物理攻撃。低確率で麻痺を付与する。" },
+  470: { name: "輝く風", cost: 5.2, type: "物理", color: "金", comment: "敵全体に倍率135%の風属性物理攻撃。低確率で麻痺を付与する。実測例: 龍神ククルカン" },
   471: { name: "リップルフリップ", cost: 5.2, type: "物理", color: "金", comment: "実測例: 湖の騎士ランスロット" },
   472: { name: "あらわな踊り", cost: 5.2, type: "サポート", color: "金", comment: "アメノウズメ 系統" },
   473: { name: "虚空剣", cost: 5.2, type: "物理", color: "金", comment: "実測例: 龍王ライシーヤ" },
