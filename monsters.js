@@ -1315,14 +1315,14 @@ const MONSTERS = {
       rarity: 2,
       attribute: "水",
       race: "水族",
-      stats: {"hp":"???","attack":"???","speed":"???"},
-      exSkill: "未確認（個別ページ未取得）",
-      maxCapacity: [12,15],
+      stats: {"hp":"80-85","attack":"50-53","speed":"63-67"},
+      exSkill: {"normal":{"effect":"ランダムな敵1体への攻撃。水中ステージでは威力が上がる（倍率は未確認）","name":"およいでたいあたり"},"super":{"effect":"同上（倍率・通常EXとの差異は未確認）","name":"およげたいあたり"}},
+      maxCapacity: [16,18],
       initialReels: [
-        [],
-        []
+        [3,3,11,104,41,275],
+        [3,11,41,41,275,275]
       ],
-      availableSkillIds: []
+      availableSkillIds: [3,11,22,29,41,104,275]
     },
     {
       id: "OBS01-026",
@@ -1334,8 +1334,8 @@ const MONSTERS = {
       exSkill: {"normal":{"effect":"水属性の強力な単体攻撃。水中ステージでは威力がさらに上がる（倍率は未確認）","name":"およいでとっしん"},"super":{"effect":"同上（倍率・通常EXとの差異は未確認）","name":"およいでもうとっしん"}},
       maxCapacity: [17.0,19.0,22.0],
       initialReels: [
-        [],
-        [],
+        [3,3,11,104,41,275],
+        [3,11,41,41,275,275],
         [3,41,41,275,275,426]
       ],
       availableSkillIds: [3,11,22,29,38,41,104,258,275,325,426]
